@@ -6,6 +6,8 @@ params:
   pride: true
   visual_effects: true
   github_issue_url: https://github.com/ApolloRoboto/alexforhire.dev/issues/new/choose
+  umami:
+    website_id: "1234"
   socials:
   - name: GitHub
     shown: true
