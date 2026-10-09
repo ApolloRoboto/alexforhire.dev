@@ -1,5 +1,5 @@
 ---
-title: Personal Site apolloroboto.dev
+title: Personal Site alexforhire.dev
 date: 2026-03-14
 weight: 60
 draft: false
@@ -30,9 +30,9 @@ frameworks:
     version: "4.1"
 urls:
   - name: GitHub
-    url:  https://github.com/ApolloRoboto/apolloroboto.dev
+    url:  https://github.com/ApolloRoboto/alexforhire.dev
   - name: Home Page
-    url:  https://www.apolloroboto.dev/
+    url:  https://www.alexforhire.dev/
 ---
 
 *Originally created in 2023*

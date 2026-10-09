@@ -1,9 +1,9 @@
-baseURL: https://www.apolloroboto.dev/
+baseURL: https://www.alexforhire.dev/
 languageCode: en-us
 defaultContentLanguage: en
-title: ApolloRoboto
+title: Alexandre Thibessart
 theme: custom_theme
-copyright: ApolloRoboto
+copyright: Alexandre Thibessart
 
 params:
   author:
@@ -12,7 +12,7 @@ params:
   debug: false
   visual_effects: true
   pride: false
-  github_issue_url: https://github.com/ApolloRoboto/apolloroboto.dev/issues/new/choose
+  github_issue_url: https://github.com/ApolloRoboto/alexforhire.dev/issues/new/choose
   umami:
     website_id: c71162c1-6679-44b7-a41e-45ef287aa118
   socials:
@@ -53,7 +53,7 @@ params:
       icon_url: /images/Email_Icon.svg
     - name: RSS
       shown: true
-      url: https://www.apolloroboto.dev/index.xml
+      url: https://www.alexforhire.dev/index.xml
       text: Subscribe
       icon_url: /images/RSS_Icon.svg
 
