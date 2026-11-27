@@ -4,9 +4,9 @@
         {{/*  Title  */}}
         <div class="lg:text-left text-center my-auto text-neutral-900">
             {{ if .IsHome }}
-                <span>{{ .Site.Title }} >_<span class="text-amber-50 selection:text-neutral-900"><</span></span>
+                <span>{{ .Site.Title }} &#62;<span class="animate-cursor-blink">_</span><span class="text-amber-50 selection:text-neutral-900"><</span></span>
             {{ else }}
-                <a href="/">{{ .Site.Title }} >_<span class="text-amber-50 selection:text-neutral-900"><</span></a>
+                <a href="/">{{ .Site.Title }} &#62;<span class="animate-cursor-blink">_</span><span class="text-amber-50 selection:text-neutral-900"><</span></a>
             {{ end }}
         </div>
 

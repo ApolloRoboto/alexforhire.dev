@@ -25,7 +25,7 @@ const params = {
 };
 
 
-const canvas = document.querySelector("#threejs");
+const canvas = document.getElementById("threejs");
 
 window.addEventListener('resize', on_window_resize, false);
 canvas.addEventListener('mousemove', on_canvas_mouse_move, false);

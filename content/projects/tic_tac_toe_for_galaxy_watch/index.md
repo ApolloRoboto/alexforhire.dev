@@ -3,7 +3,7 @@ title: Galaxy Watch app with 100k downloads
 date: 2026-08-14
 author: ApolloRoboto
 summary: A stylish and simple Tic-Tac-Toe app for Galaxy watch. With more than 100k downloads.
-weight: 70
+weight: 80
 featured: false
 draft: false
 thumbnail: thumbnail.png

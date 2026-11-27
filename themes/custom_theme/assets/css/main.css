@@ -6,6 +6,16 @@
 @theme {
     --font-sans: "Roboto", sans-serif;
     --font-mono: "Fira Code", sans-serif;
+
+    --animate-cursor-blink: cursor-blink 1s linear infinite;
+    @keyframes cursor-blink {
+        5%, 45% {
+          opacity: 1;
+        }
+        55%, 95% {
+          opacity: 0;
+        }
+    }
 }
 
 .markdown {
